@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div id="search-box">
+            <input type="text" id="search-input" placeholder="ใส่ชื่อเมือง">
+            <button id="search-btn">search</button>
+            <button id="clear-btn">clear</button>
+        </div>
+
+        <div id="weather-display" style="display: none;">
+            <div id="hero">
+                <img src="" alt="รูปสภาพอากาศ" id="weather-img">
+                <h1 id="city-name"></h1>
+                <div id="temperature"></div>
+            </div>
+            <div id="detail">
+                <p>Feel like: <span id="feel-like"></span></p>
+                <p>Weather: <span id="weather"></span></p>
+                <p>Humidity: <span id="humidity"></span></p>
+                <p>Wind speed: <span id="wind-speed"></span></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
